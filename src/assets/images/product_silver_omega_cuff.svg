@@ -1,0 +1,25 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 600 600" fill="none">
+  <rect width="600" height="600" fill="#F5F3F0"/>
+  <ellipse cx="300" cy="462" rx="170" ry="24" fill="#171618" fill-opacity="0.09"/>
+  <defs>
+    <linearGradient id="silverBand" x1="120" y1="160" x2="480" y2="410" gradientUnits="userSpaceOnUse">
+      <stop offset="0%" stop-color="#F8FAFC"/>
+      <stop offset="35%" stop-color="#CBD5E1"/>
+      <stop offset="65%" stop-color="#FFFFFF"/>
+      <stop offset="100%" stop-color="#94A3B8"/>
+    </linearGradient>
+    <linearGradient id="silverInner" x1="140" y1="210" x2="460" y2="390" gradientUnits="userSpaceOnUse">
+      <stop offset="0%" stop-color="#94A3B8"/>
+      <stop offset="50%" stop-color="#E2E8F0"/>
+      <stop offset="100%" stop-color="#64748B"/>
+    </linearGradient>
+  </defs>
+  <!-- Sculptural Silver Omega Open Collar Cuff -->
+  <path d="M402 192C446 216 472 255 472 298C472 372 395 430 300 430C205 430 128 372 128 298C128 255 154 216 198 192" stroke="url(#silverInner)" stroke-width="52" stroke-linecap="round"/>
+  <path d="M400 184C446 210 474 252 474 298C474 374 396 434 300 434C204 434 126 374 126 298C126 252 154 210 200 184" stroke="url(#silverBand)" stroke-width="40" stroke-linecap="round"/>
+  <!-- Highlight Rim -->
+  <path d="M430 232C455 256 468 282 464 316C458 370 388 420 300 420C212 420 142 370 136 316" stroke="#FFFFFF" stroke-opacity="0.7" stroke-width="5" stroke-linecap="round"/>
+  <!-- Rounded Cuff Ends -->
+  <circle cx="200" cy="184" r="18" fill="url(#silverBand)"/>
+  <circle cx="400" cy="184" r="18" fill="url(#silverBand)"/>
+</svg>

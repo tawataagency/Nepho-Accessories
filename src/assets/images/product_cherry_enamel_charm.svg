@@ -1,0 +1,35 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 600 600" fill="none">
+  <rect width="600" height="600" fill="#F5F3F0"/>
+  <ellipse cx="300" cy="500" rx="125" ry="18" fill="#171618" fill-opacity="0.09"/>
+  <defs>
+    <linearGradient id="goldClasp" x1="250" y1="80" x2="360" y2="210" gradientUnits="userSpaceOnUse">
+      <stop offset="0%" stop-color="#F7E5A8"/>
+      <stop offset="50%" stop-color="#D4AE58"/>
+      <stop offset="100%" stop-color="#9A762A"/>
+    </linearGradient>
+    <radialGradient id="cherryL" cx="35%" cy="32%" r="65%">
+      <stop offset="0%" stop-color="#EF5A6B"/>
+      <stop offset="55%" stop-color="#B92336"/>
+      <stop offset="100%" stop-color="#7B1120"/>
+    </radialGradient>
+    <radialGradient id="cherryR" cx="35%" cy="32%" r="65%">
+      <stop offset="0%" stop-color="#EA4D60"/>
+      <stop offset="55%" stop-color="#AA1D30"/>
+      <stop offset="100%" stop-color="#700D1B"/>
+    </radialGradient>
+  </defs>
+  <!-- Keyring & Clasp -->
+  <circle cx="300" cy="112" r="28" stroke="url(#goldClasp)" stroke-width="10"/>
+  <path d="M286 140H314L310 176H290L286 140Z" fill="url(#goldClasp)"/>
+  <circle cx="300" cy="196" r="24" stroke="url(#goldClasp)" stroke-width="8"/>
+  <!-- Gold Stems -->
+  <path d="M300 220C294 268 250 315 232 365" stroke="url(#goldClasp)" stroke-width="7" stroke-linecap="round"/>
+  <path d="M300 220C312 272 348 318 368 370" stroke="url(#goldClasp)" stroke-width="7" stroke-linecap="round"/>
+  <!-- Enamel Leaf -->
+  <path d="M300 224C334 212 366 226 376 250C342 262 314 250 300 224Z" fill="#5D7E5B" stroke="#C5A059" stroke-width="4"/>
+  <!-- Glossy Cherries -->
+  <circle cx="228" cy="396" r="56" fill="url(#cherryL)"/>
+  <ellipse cx="208" cy="374" rx="14" ry="8" transform="rotate(-30 208 374)" fill="#FFFFFF" fill-opacity="0.55"/>
+  <circle cx="370" cy="402" r="56" fill="url(#cherryR)"/>
+  <ellipse cx="350" cy="380" rx="14" ry="8" transform="rotate(-30 350 380)" fill="#FFFFFF" fill-opacity="0.55"/>
+</svg>

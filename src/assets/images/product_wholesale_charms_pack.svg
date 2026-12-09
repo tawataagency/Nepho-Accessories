@@ -1,0 +1,54 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 600 600" fill="none">
+  <rect width="600" height="600" fill="#F5F3F0"/>
+  <ellipse cx="300" cy="508" rx="185" ry="20" fill="#171618" fill-opacity="0.08"/>
+  <defs>
+    <linearGradient id="boxGrad" x1="120" y1="120" x2="480" y2="480" gradientUnits="userSpaceOnUse">
+      <stop offset="0%" stop-color="#FFFFFF"/>
+      <stop offset="100%" stop-color="#EFECE8"/>
+    </linearGradient>
+    <linearGradient id="goldMetal" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0%" stop-color="#F6E2A3"/>
+      <stop offset="50%" stop-color="#D4AF5A"/>
+      <stop offset="100%" stop-color="#9A7830"/>
+    </linearGradient>
+  </defs>
+  <!-- Display Tray Box -->
+  <rect x="96" y="114" width="408" height="366" rx="28" fill="url(#boxGrad)" stroke="#D9D2CC" stroke-width="3"/>
+  <rect x="116" y="134" width="368" height="326" rx="20" fill="#FAF8F6" stroke="#E7E2DF" stroke-width="2"/>
+  <!-- Grid Dividers for 6 Curated Charms in Wholesale Pack -->
+  <line x1="238" y1="146" x2="238" y2="448" stroke="#E7E2DF" stroke-width="2" stroke-dasharray="5 5"/>
+  <line x1="362" y1="146" x2="362" y2="448" stroke="#E7E2DF" stroke-width="2" stroke-dasharray="5 5"/>
+  <line x1="128" y1="297" x2="472" y2="297" stroke="#E7E2DF" stroke-width="2" stroke-dasharray="5 5"/>
+
+  <!-- Charm 1: Pearl Loop -->
+  <circle cx="177" cy="182" r="11" stroke="url(#goldMetal)" stroke-width="4" fill="none"/>
+  <circle cx="177" cy="214" r="9" fill="#FFFFFF" stroke="#DFD8D0" stroke-width="1.5"/>
+  <circle cx="163" cy="231" r="9" fill="#FFFFFF" stroke="#DFD8D0" stroke-width="1.5"/>
+  <circle cx="191" cy="231" r="9" fill="#FFFFFF" stroke="#DFD8D0" stroke-width="1.5"/>
+  <circle cx="177" cy="249" r="9" fill="#FFFFFF" stroke="#DFD8D0" stroke-width="1.5"/>
+
+  <!-- Charm 2: Ribbon Bow -->
+  <circle cx="300" cy="182" r="11" stroke="url(#goldMetal)" stroke-width="4" fill="none"/>
+  <path d="M300 218C280 202 256 206 262 224C268 238 290 232 300 224C310 232 332 238 338 224C344 206 320 202 300 218Z" fill="#D49AA3" stroke="#B77580" stroke-width="2"/>
+  <path d="M294 226L278 262L292 256M306 226L322 262L308 256" stroke="#B77580" stroke-width="4" stroke-linecap="round"/>
+
+  <!-- Charm 3: Red Cherry -->
+  <circle cx="423" cy="182" r="11" stroke="url(#goldMetal)" stroke-width="4" fill="none"/>
+  <path d="M423 195C420 214 406 228 403 240M423 195C428 214 439 228 442 240" stroke="#7A8F6B" stroke-width="3" stroke-linecap="round"/>
+  <circle cx="402" cy="248" r="14" fill="#B63747"/>
+  <circle cx="442" cy="248" r="14" fill="#A02A39"/>
+
+  <!-- Charm 4: Heart Locket -->
+  <circle cx="177" cy="336" r="11" stroke="url(#goldMetal)" stroke-width="4" fill="none"/>
+  <path d="M177 408C177 408 148 388 148 369C148 359 156 352 165 352C171 352 175 356 177 360C179 356 183 352 189 352C198 352 206 359 206 369C206 388 177 408 177 408Z" fill="url(#goldMetal)"/>
+
+  <!-- Charm 5: Braided Paracord -->
+  <circle cx="300" cy="336" r="11" stroke="#7D828A" stroke-width="4" fill="none"/>
+  <path d="M290 350C274 374 282 414 300 414C318 414 326 374 310 350" stroke="#4D7C7B" stroke-width="9" stroke-linecap="round"/>
+  <path d="M290 350C274 374 282 414 300 414C318 414 326 374 310 350" stroke="#E29578" stroke-width="3.5" stroke-dasharray="5 7" stroke-linecap="round"/>
+
+  <!-- Charm 6: Starburst Pearl -->
+  <circle cx="423" cy="336" r="11" stroke="url(#goldMetal)" stroke-width="4" fill="none"/>
+  <path d="M423 354L430 375L452 375L434 388L441 409L423 396L405 409L412 388L394 375L416 375Z" fill="#FAF8F6" stroke="#C5A059" stroke-width="3"/>
+  <circle cx="423" cy="383" r="6" fill="#C5A059"/>
+</svg>
